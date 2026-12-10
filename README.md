@@ -22,6 +22,7 @@ I build backend systems whose first requirement is correctness: services that wr
 
 | Project | What it does | Built with | Try it |
 |---|---|---|---|
+| [Provenance RAG](https://github.com/abuhuraira99/provenance-rag) | Question answering over messy document folders that returns the value plus the minimal set of files proving it, and an empty answer when the folder does not say. Graded 10/10 in the AMD AI League | Python, Qwen3-VL-8B on AMD ROCm | [repo](https://github.com/abuhuraira99/provenance-rag) |
 | [Patchlane](https://github.com/abuhuraira99/patchlane) | Security check-up for APIs and MCP agent tools: OWASP API Top 10 review of OpenAPI specs, headers, JWTs and release diffs, with fix code in five frameworks and a GitHub Action that reports in SARIF | TypeScript | [patchlane.pages.dev](https://patchlane.pages.dev) |
 | [Wherewise](https://github.com/abuhuraira99/wherewise) | Turns a spreadsheet of located events into a tested map: Getis-Ord Gi* hot spots with FDR correction, Mann-Kendall trends, space-time cubes and a Map Honesty audit | React 19, MapLibre, H3, Cloudflare Workers | [live](https://wherewise.iamabuhuraira7.workers.dev) |
 | [Grammage](https://github.com/abuhuraira99/grammage) | A carbon label for software: grams of CO₂e per request using the SCI spec (ISO/IEC 21031), live grid data and a reduction plan | Svelte 5, TypeScript | [live](https://grammage.iamabuhuraira7.workers.dev) |
@@ -32,4 +33,4 @@ I build backend systems whose first requirement is correctness: services that wr
 | [QHack 2026](https://github.com/abuhuraira99/qhack-2026-solutions) | 22 of 23 quantum programming challenges in PennyLane, 34th of 1,652 teams | Python, PennyLane | [repo](https://github.com/abuhuraira99/qhack-2026-solutions) |
 | [BookOutlet Scraper Pro](https://github.com/abuhuraira99/bookoutlet-scraper-pro) | Catalog extraction and live stock monitoring past Shopify's 25,000-product limit, resumable jobs, 113 tests | Python, Flask, SQLite | [releases](https://github.com/abuhuraira99/bookoutlet-scraper-pro/releases) |
 
-Production client work (Inventory Autopilot, Order Tracker Pro) and the AMD AI League systems (Provenance RAG, Lumen OCR, Wayfinder) are private. I give code walkthroughs or read access on request.
+Production client work (Inventory Autopilot, Order Tracker Pro) and the other two AMD AI League systems (Lumen OCR, Wayfinder) are private. I give code walkthroughs or read access on request.
