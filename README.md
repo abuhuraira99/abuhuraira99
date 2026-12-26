@@ -1,36 +1,63 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Abu Huraira: correctness-critical backend systems, idempotent reconciliation at million-record scale, provenance-grounded retrieval and GPU inference under hard latency budgets" width="100%">
+  <img src="assets/banner.png" alt="The in-house developer your e-commerce business doesn't have." width="100%">
 </p>
 
-I build backend systems whose first requirement is correctness: services that write to live accounts, reconcile million-row datasets and run for months without anyone watching. I lead software development at an Amazon agency for US clients and finish my BS in Software Engineering at The University of Lahore in July 2027.
+I build software for e-commerce businesses of every size: agencies, multi-account sellers, wholesale and dropshipping teams, prep centres and 3PLs. Custom systems, integrations, dashboards and automation, whatever your operation needs.
+
+I'm Lead Software Engineer at Ecollabers (PVT) LTD., a US-market Amazon account management agency. The systems below run on its clients' seller accounts.
 
 <p>
-  <a href="https://www.linkedin.com/in/abu-huraira-dev"><img src="https://img.shields.io/badge/LinkedIn-abu--huraira--dev-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:iamabuhuraira7@gmail.com"><img src="https://img.shields.io/badge/Email-iamabuhuraira7%40gmail.com-2f1ce6?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="assets/Abu-Huraira-Engineering-Portfolio.pdf"><img src="https://img.shields.io/badge/Portfolio-PDF%2C%206%20pages-c8ff2e?style=flat-square&logo=adobeacrobatreader&logoColor=black&labelColor=c8ff2e" alt="Portfolio PDF"></a>
-  <img src="https://img.shields.io/badge/Open%20to-remote%20roles%2C%20any%20time%20zone-ff3d8b?style=flat-square" alt="Open to remote roles">
+  <a href="https://wa.me/923296247414"><img src="https://img.shields.io/badge/WhatsApp-%2B92%20329%206247414-FD5B21?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp +92 329 6247414"></a>
+  <a href="mailto:iamabuhuraira7@gmail.com"><img src="https://img.shields.io/badge/Email-iamabuhuraira7%40gmail.com-141513?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/abu-huraira-dev"><img src="https://img.shields.io/badge/LinkedIn-abu--huraira--dev-141513?style=flat-square" alt="LinkedIn"></a>
 </p>
 
-<p align="center"><img src="assets/slide-01.png" alt="In production: Inventory Autopilot, 1,694 unattended runs, 170,000 SKUs reconciled each run, 1.15 million supplier rows, about 400 tests" width="100%"></p>
-<p align="center"><img src="assets/slide-02.png" alt="AMD AI League: 14th of 6,679. Provenance-grounded RAG graded 10/10, vision-language OCR 9/10, 7th of 96 teams on AMD's graded board" width="100%"></p>
-<p align="center"><img src="assets/slide-03.png" alt="Open source: Patchlane, Wherewise, Grammage, Parallax HR, Plumbline and Tacit" width="100%"></p>
-<p align="center"><img src="assets/slide-04.png" alt="Arsenal: inference, retrieval and agents, reliability, statistics, security, quantum, edge and UI" width="100%"></p>
-<p align="center"><img src="assets/slide-05.png" alt="Record: AMD AI League 14 of 6,679, QHack 2026 34 of 1,652 solo, AMD ROCm exam 96.66%, CGPA 3.65, EF SET C2" width="100%"></p>
-<p align="center"><img src="assets/slide-06.png" alt="Open to remote roles in any time zone. iamabuhuraira7@gmail.com" width="100%"></p>
+## Running for clients
 
-## Projects you can open
+This code is private. I can walk you through any of it on a call.
 
-| Project | What it does | Built with | Try it |
-|---|---|---|---|
-| [Provenance RAG](https://github.com/abuhuraira99/provenance-rag) | Question answering over messy document folders that returns the value plus the minimal set of files proving it, and an empty answer when the folder does not say. Graded 10/10 in the AMD AI League | Python, Qwen3-VL-8B on AMD ROCm | [repo](https://github.com/abuhuraira99/provenance-rag) |
-| [Patchlane](https://github.com/abuhuraira99/patchlane) | Security check-up for APIs and MCP agent tools: OWASP API Top 10 review of OpenAPI specs, headers, JWTs and release diffs, with fix code in five frameworks and a GitHub Action that reports in SARIF | TypeScript | [patchlane.pages.dev](https://patchlane.pages.dev) |
-| [Wherewise](https://github.com/abuhuraira99/wherewise) | Turns a spreadsheet of located events into a tested map: Getis-Ord Gi* hot spots with FDR correction, Mann-Kendall trends, space-time cubes and a Map Honesty audit | React 19, MapLibre, H3, Cloudflare Workers | [live](https://wherewise.iamabuhuraira7.workers.dev) |
-| [Grammage](https://github.com/abuhuraira99/grammage) | A carbon label for software: grams of CO₂e per request using the SCI spec (ISO/IEC 21031), live grid data and a reduction plan | Svelte 5, TypeScript | [live](https://grammage.iamabuhuraira7.workers.dev) |
-| [Parallax HR](https://github.com/abuhuraira99/parallax-hr) | Decision integrity for people teams: rater bias fingerprints, calibrated appraisals, blind interview panels and a human-in-charge audit trail | React 19, TypeScript, Cloudflare Workers | [live](https://parallax-hr.iamabuhuraira7.workers.dev) |
-| [Plumbline](https://github.com/abuhuraira99/plumbline) | A business health check for organisations of 5 to 200 people: risk register, 90-day sprint plan and board report, entirely in the browser | React 19, TypeScript, Python | [live](https://plumbline.iamabuhuraira7.workers.dev) |
-| [Tacit](https://github.com/abuhuraira99/tacit) | Reads Claude Code history locally and turns repeated instructions into rules, skills and hooks | Node.js | [readme](https://github.com/abuhuraira99/tacit#readme) |
-| [TrendScope](https://github.com/abuhuraira99/trendscope-nasa-space-apps-2026) | NASA Space Apps 2026: trend tests on 19 NASA Earth variables on a 3D globe | TypeScript | [repo](https://github.com/abuhuraira99/trendscope-nasa-space-apps-2026) |
-| [QHack 2026](https://github.com/abuhuraira99/qhack-2026-solutions) | 22 of 23 quantum programming challenges in PennyLane, 34th of 1,652 teams | Python, PennyLane | [repo](https://github.com/abuhuraira99/qhack-2026-solutions) |
-| [BookOutlet Scraper Pro](https://github.com/abuhuraira99/bookoutlet-scraper-pro) | Catalog extraction and live stock monitoring past Shopify's 25,000-product limit, resumable jobs, 113 tests | Python, Flask, SQLite | [releases](https://github.com/abuhuraira99/bookoutlet-scraper-pro/releases) |
+| | |
+|---|---|
+| <img src="assets/inventory-autopilot.png" alt="Inventory Autopilot status screen" width="420"> | **Inventory Autopilot**<br>Checks a live Amazon account's stock against a supplier file of 1.15 million products every hour. Before it, 38,341 quantities were wrong and 196 products were on sale with no stock behind them. It can't send a price, and any change can be undone in one click. |
+| <img src="assets/crosscheck.png" alt="Crosscheck results on demo data" width="420"> | **Crosscheck**<br>Compares Amazon's monthly settlement report with the agency's Google Sheet, order by order, to the cent. It only ever reads the sheet. The screen shows demo data. |
+| <img src="assets/order-tracker-pro.png" alt="Order Tracker Pro with order details blurred" width="420"> | **Order Tracker Pro**<br>Reads vendor emails in Gmail and Outlook and fills in the tracking numbers for four seller accounts. In use every working day since July 2026. |
 
-Production client work (Inventory Autopilot, Order Tracker Pro) and the other two AMD AI League systems (Lumen OCR, Wayfinder) are private. I give code walkthroughs or read access on request.
+## E-commerce tools you can open
+
+| Project | What it does | Built with |
+|---|---|---|
+| [RetractIQ](https://github.com/abuhuraira99/retractiq) | Android app that helps Amazon sellers get IP complaints taken back: one case per complaint, ready emails, and reminders on day 3, 7 and 14 | Java, Firebase |
+| [AwesomeBooks Scraper Pro](https://github.com/abuhuraira99/awesomebooks-scraper-pro) | Pulls the catalogue from AwesomeBooks and watches new and used stock, with prices for US shipping | Python, Flask, SQLite |
+| [BookOutlet Scraper Pro](https://github.com/abuhuraira99/bookoutlet-scraper-pro) | Pulls the catalogue from BookOutlet and watches real stock quantities. Stopped jobs pick up where they left off | Python, Flask, SQLite |
+
+<p align="center"><a href="https://github.com/abuhuraira99/retractiq"><img src="assets/retractiq.png" alt="RetractIQ: the listing is blocked on day 0, and the Home screen shows which follow-up is due" width="80%"></a></p>
+
+## What I can build for you
+
+Anything your team does by hand, or can't do at all:
+
+- stock and price sync between suppliers and your stores
+- order and tracking updates
+- settlement and fee checks
+- supplier, product and listing data
+- reports and dashboards in Google Sheets or Excel
+- links between Amazon, Walmart, Shopify, your CRM and the tools you already use
+
+Anything that touches a seller account is tested before it goes near live data, kept read-only wherever possible, and given an undo for whatever it changes. The first small tool for a new client is free.
+
+I mostly use Python, FastAPI, PostgreSQL, Docker, the Amazon Selling Partner API and browser automation.
+
+## Other work
+
+| Project | What it does |
+|---|---|
+| [Patchlane](https://github.com/abuhuraira99/patchlane) | Security check-up for APIs, with fix code. [Live](https://patchlane.pages.dev) |
+| [Provenance RAG](https://github.com/abuhuraira99/provenance-rag) | Answers questions over messy document folders and names the files that prove each answer. Graded 10/10 in the AMD AI League |
+| [Wherewise](https://github.com/abuhuraira99/wherewise) | Turns a spreadsheet of locations into a tested map. [Live](https://wherewise.iamabuhuraira7.workers.dev) |
+| [Plumbline](https://github.com/abuhuraira99/plumbline) | Business health check for small organisations, with a 90-day plan. [Live](https://plumbline.iamabuhuraira7.workers.dev) |
+| [Parallax HR](https://github.com/abuhuraira99/parallax-hr) | Finds rater bias in appraisals and interviews. |
+| [Grammage](https://github.com/abuhuraira99/grammage) | Carbon label for software. [Live](https://grammage.iamabuhuraira7.workers.dev) |
+
+I finished 14th of 6,679 in the AMD AI League and 34th of 1,652 teams in [QHack 2026](https://github.com/abuhuraira99/qhack-2026-solutions), both hard problems with a fixed deadline.
+
+Based in Lahore, available in any time zone. Tell me what's slowing your team down.
